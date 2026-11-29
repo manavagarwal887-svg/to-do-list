@@ -1,0 +1,55 @@
+body{
+    background-image:url("https://img.magnific.com/premium-photo/school-theme-vector-background_1253276-9304.jpg?semt=ais_hybrid&w=740&q=80");
+    background-repeat: repeat;
+    background-size: cover;
+    color: antiquewhite;
+
+    background-position: center;
+    min-height: 110vh;
+    margin: 0;
+
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    text-align: center;
+    padding-top:50px;
+}
+main{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-direction: column;
+
+    width:350px;
+    margin: 40px auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+}
+input{
+    border-radius: 8px;
+    border: 2px solid antiquewhite;
+
+    padding: 8px;
+    background: rgba(255, 255, 255, 0.9);
+    color: black;
+    outline: none;
+}
+button{
+    border: 2px solid black;
+    border-radius: 5px;
+    background-color: rgb(56, 75, 100);
+    color: white;
+
+    padding: 8px 15px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(4, 4, 65);
+}
